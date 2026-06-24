@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "onthi2", "onthi2\onthi2.csproj", "{25905C3D-346E-4F09-ACC5-31AC05E1811C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{25905C3D-346E-4F09-ACC5-31AC05E1811C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25905C3D-346E-4F09-ACC5-31AC05E1811C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25905C3D-346E-4F09-ACC5-31AC05E1811C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25905C3D-346E-4F09-ACC5-31AC05E1811C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {906041EB-35A1-4C60-B977-5C8829E17CD1}
+	EndGlobalSection
+EndGlobal
