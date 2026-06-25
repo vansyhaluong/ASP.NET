@@ -31,3 +31,4 @@ C:\Users\admin\OneDrive\Máy tính\ASP.NET\onthi1\onthi2\obj\Debug\net8.0\refint
 C:\Users\admin\OneDrive\Máy tính\ASP.NET\onthi1\onthi2\obj\Debug\net8.0\onthi2.pdb
 C:\Users\admin\OneDrive\Máy tính\ASP.NET\onthi1\onthi2\obj\Debug\net8.0\onthi2.genruntimeconfig.cache
 C:\Users\admin\OneDrive\Máy tính\ASP.NET\onthi1\onthi2\obj\Debug\net8.0\ref\onthi2.dll
+C:\Users\admin\OneDrive\Máy tính\ASP.NET\onthi1\onthi2\obj\Debug\net8.0\onthi2.sourcelink.json

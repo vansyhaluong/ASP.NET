@@ -10,7 +10,7 @@
         };
         public List<Customer> GetAllCustomers()
         {
-            return customers;
+            return customers.OrderByDescending(x=>x.Age).ToList();
         }
         public void add(Customer customer)
         {

@@ -1,0 +1,45 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model Student
+<style>
+    .form-container {
+        max-width: 500px;
+        margin: 0 auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        background-color: #f9f9f9;
+        justify-content: center;
+    }
+    </style>
+<div class="form-container">
+    <form method="post">
+        <div class="mb-3">
+            <label asp-for="Name">Name</label>
+            <input asp-for="Name" type="text" class="form-control"/>
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label >Age</label>
+            <input asp-for="Age" type="number" class="form-control" />
+            <span asp-validation-for="Age" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label >Lớp</label>
+            <input asp-for="Lop" type="text" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label >Email</label>
+            <input asp-for="Email" type="text" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Ngày sinh</label>
+            <input asp-for="Ngaysinh" type="date" class="form-control" />
+            <span asp-validation-for="Ngaysinh" class="text-danger"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>

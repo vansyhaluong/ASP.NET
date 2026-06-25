@@ -1,0 +1,51 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model Student
+<style>
+    .form-container {
+        width: 500px;
+        margin: 0 auto;
+        justify-content: center;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        padding: 20px;
+        background-color: #f9f9f9;
+    }
+</style>
+<div class="form-container">
+    <form method="post">
+        <h2>Sửa thông tin sinh viên</h2>
+        <div class="mb-3">
+            <label >ID</label>
+            <input asp-for="Id" type="text" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Name">Name</label>
+            <input asp-for="Name" type="text" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Age</label>
+            <input asp-for="Age" type="number" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Lớp</label>
+            <input asp-for="Lop" type="text" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Email</label>
+            <input asp-for="Email" type="text" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Phone</label>
+            <input asp-for="Phone" type="number" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Ngày sinh</label>
+            <input asp-for="Ngaysinh" type="date" class="form-control" />
+        </div>
+        <a class="btn btn-primary" asp-action="ListStudent">Quay lại</a>
+    </form>
+</div>

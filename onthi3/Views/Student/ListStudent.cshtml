@@ -1,0 +1,47 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model List<Student>
+<style>
+    .custom-table {
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+        .custom-table thead {
+            background-color: #0d6efd;
+            color: white;
+        }
+
+        .custom-table tbody tr:hover {
+            background-color: #f5f5f5;
+        }
+</style>
+<h2>Danh sách sinh viên</h2>
+<a class="btn btn-primary" asp-action="AddStudent">Add new</a>
+<table border="1" cellpadding="10" class="table custom-table w-100">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Lớp</th>
+        <th>Phone</th>
+        <th>Ngày sinh</th>
+        <th>Action</th>
+    </tr>
+    @foreach(var item in Model){
+        <tr>
+            <td>@item.Name</td>
+            <td>@item.Age</td>
+            <td>@item.Lop</td>
+            <td>@item.Phone</td>
+            <td>@item.Ngaysinh.ToString("dd/MM/yyyy")</td>
+            <td>
+                <a class="btn btn-info" asp-route-id="@item.Id" asp-action="StudentDetail">Detail</a>
+                <a class="btn btn-warning" asp-route-id="@item.Id" asp-action="EditStudent">Edit</a>
+                <a class="btn btn-danger" asp-route-id="@item.Id" asp-action="DeleteStudent" onclick="return confirm('Bạn có chắc muốn xóa không?')">Delete</a>
+        </tr>
+    }
+</table>

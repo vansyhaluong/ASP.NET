@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("onthi2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4dde7891ed43c83acb2db9d6648e034bda6a89ab")]
 [assembly: System.Reflection.AssemblyProductAttribute("onthi2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("onthi2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
